@@ -1,4 +1,8 @@
-# Ford Used-Car Price Regression
+<div align="center">
+
+![Ford Price Regression — animated project overview](./docs/assets/readme/linear-regression-hero.svg)
+
+</div>
 
 [![Jupyter](https://img.shields.io/badge/notebook-Jupyter-f37626?logo=jupyter&logoColor=white)](./Untitled.ipynb)
 [![scikit-learn](https://img.shields.io/badge/model-Linear_Regression-f7931e?logo=scikitlearn&logoColor=white)](./Untitled.ipynb)
